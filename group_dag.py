@@ -40,6 +40,8 @@ with DAG(
 
             task7 >> task8 >> task9
 
+
+
         task5 >> nested_tg >> task6
 
     # Cross-group dependency
