@@ -5,7 +5,7 @@ from airflow.utils.task_group import TaskGroup
 from datetime import datetime
 
 with DAG(
-    dag_id='example_dag',
+    dag_id='DAG_GROUP_DEPENDENCIES',
     start_date=datetime(2025, 1, 1),
     schedule=None,
     catchup=False
